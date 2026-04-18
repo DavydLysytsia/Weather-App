@@ -1,0 +1,15 @@
+# OS junk
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editor caches
+.vscode/
+.idea/
+*.swp
+
+# Logs
+*.log
+
+# Dependencies (just in case)
+node_modules/
